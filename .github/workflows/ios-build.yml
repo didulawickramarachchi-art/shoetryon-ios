@@ -11,12 +11,17 @@ jobs:
     timeout-minutes: 120
     steps:
       - name: Checkout (with LFS)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           lfs: true
 
-      - name: Show Xcode version
-        run: xcodebuild -version
+      - name: Select newest Xcode
+        run: |
+          ls -d /Applications/Xcode*.app
+          XC=$(ls -d /Applications/Xcode_*.app | grep -v -i beta | sort -V | tail -1)
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+          echo "::notice title=Xcode::$(xcodebuild -version | tr '\n' ' ')"
 
       - name: Restore executable permissions
         run: chmod +x process_symbols.sh process_symbols_il2cpp.sh usymtool usymtoolarm64
@@ -37,6 +42,14 @@ jobs:
             | tee "$RUNNER_TEMP/xcodebuild.log" | grep -E "error:|warning: .*fatal|\*\* ARCHIVE" || true
           test -d "$RUNNER_TEMP/ShoeTryOn.xcarchive/Products/Applications"
 
+      - name: Report build errors
+        if: failure()
+        run: |
+          LOG="$RUNNER_TEMP/xcodebuild.log"
+          [ -f "$LOG" ] || exit 0
+          grep -E "error:|fatal error|BUILD FAILED|ARCHIVE FAILED|Command .* failed" "$LOG" | sort -u | head -25 | while IFS= read -r l; do echo "::error::${l:0:900}"; done
+          echo "::warning title=log tail::$(tail -25 "$LOG" | cut -c1-200 | tr '\n' '|')"
+
       - name: Package unsigned IPA
         run: |
           cd "$RUNNER_TEMP"
@@ -46,7 +59,7 @@ jobs:
           ls -lh ShoeTryOn-unsigned.ipa
 
       - name: Upload IPA
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: ShoeTryOn-unsigned-ipa
           path: ${{ runner.temp }}/ShoeTryOn-unsigned.ipa
@@ -54,7 +67,7 @@ jobs:
 
       - name: Upload build log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: xcodebuild-log
           path: ${{ runner.temp }}/xcodebuild.log
