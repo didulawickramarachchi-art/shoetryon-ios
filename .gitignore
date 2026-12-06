@@ -1,6 +1,6 @@
 .DS_Store
-build/
-DerivedData/
-Il2CppTempDirArtifacts/
+/build/
+/DerivedData/
+/Il2CppTempDirArtifacts/
 xcuserdata/
 *.xcuserstate
