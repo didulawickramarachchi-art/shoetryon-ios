@@ -69,7 +69,23 @@ jobs:
             fi
           done
           ls -la Payload/*.app/Frameworks || true
-          for f in Payload/*.app/Frameworks/*.framework; do [ -d "$f" ] && echo "::notice title=Kept framework::$(basename "$f")"; done; true
+          APP=$(ls -d Payload/*.app)
+          # Diagnostics for each embedded framework (shown as public annotations)
+          for f in "$APP"/Frameworks/*.framework; do
+            [ -d "$f" ] || continue
+            n=$(basename "$f" .framework); b="$f/$n"
+            info="$(file -b "$b" | cut -c1-80) | $(lipo -archs "$b" 2>&1) | $(vtool -show-build "$b" 2>/dev/null | grep -E 'platform|minos' | tr -s ' ' | tr '\n' ' ') | sig: $(codesign -dv "$b" 2>&1 | grep -E 'Signature|Identifier|not signed' | tr '\n' ' ') | files: $(ls "$f" | tr '\n' ' ')"
+            echo "::notice title=Framework $n::$info"
+          done
+          # Remove stale signatures copied from Unity's prebuilt frameworks, then ad-hoc sign
+          # inside-out so the bundle structure is consistent for Sideloadly to re-sign.
+          find "$APP" -name "_CodeSignature" -type d -prune -exec rm -rf {} +
+          for f in "$APP"/Frameworks/*.framework; do
+            [ -d "$f" ] && codesign --force --sign - --timestamp=none "$f"
+          done
+          codesign --force --sign - --timestamp=none "$APP"
+          codesign --verify --deep --strict --verbose=2 "$APP" 2>&1 | tail -5
+          echo "::notice title=Verify::$(codesign --verify --deep --strict "$APP" 2>&1 && echo OK)"
           zip -qry ShoeTryOn-unsigned.ipa Payload
           ls -lh ShoeTryOn-unsigned.ipa
 
