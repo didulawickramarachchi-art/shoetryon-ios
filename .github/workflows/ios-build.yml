@@ -55,6 +55,17 @@ jobs:
           cd "$RUNNER_TEMP"
           mkdir -p Payload
           cp -R ShoeTryOn.xcarchive/Products/Applications/*.app Payload/
+          # Static-library frameworks (ar archives) are already linked into the app and
+          # cannot be code-signed; iOS rejects the install (0xe8008001) if they are embedded.
+          for fw in Payload/*.app/Frameworks/*.framework; do
+            [ -d "$fw" ] || continue
+            bin="$fw/$(basename "$fw" .framework)"
+            if [ -f "$bin" ] && [ "$(head -c 7 "$bin")" = '!<arch>' ]; then
+              echo "::notice title=Removed static framework::$(basename "$fw")"
+              rm -rf "$fw"
+            fi
+          done
+          ls -la Payload/*.app/Frameworks || true
           zip -qry ShoeTryOn-unsigned.ipa Payload
           ls -lh ShoeTryOn-unsigned.ipa
 
