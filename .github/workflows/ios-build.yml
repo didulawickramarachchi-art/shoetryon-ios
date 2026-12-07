@@ -60,12 +60,16 @@ jobs:
           for fw in Payload/*.app/Frameworks/*.framework; do
             [ -d "$fw" ] || continue
             bin="$fw/$(basename "$fw" .framework)"
-            if [ -f "$bin" ] && [ "$(head -c 7 "$bin")" = '!<arch>' ]; then
-              echo "::notice title=Removed static framework::$(basename "$fw")"
+            echo "Checking $fw:"; ls -la "$fw"
+            # Keep only frameworks with a real Mach-O dynamic library; Xcode leaves static
+            # frameworks behind as resource-only shells (no binary), which fail verification.
+            if [ ! -f "$bin" ] || ! file "$bin" | grep -q "Mach-O.*dynamically linked shared library"; then
+              echo "::notice title=Removed non-dynamic framework::$(basename "$fw")"
               rm -rf "$fw"
             fi
           done
           ls -la Payload/*.app/Frameworks || true
+          for f in Payload/*.app/Frameworks/*.framework; do [ -d "$f" ] && echo "::notice title=Kept framework::$(basename "$f")"; done; true
           zip -qry ShoeTryOn-unsigned.ipa Payload
           ls -lh ShoeTryOn-unsigned.ipa
 
