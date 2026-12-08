@@ -4842,7 +4842,7 @@ struct U3CU3Ec__DisplayClass41_0_tEDB48A26A8776303E8582A21A229892BFCCD1138  : pu
 {
 	String_t* ___url;
 };
-struct U3CU3Ec__DisplayClass61_0_tB716285126D3DF61994AB388FC4AE5EEA4F97F7D  : public RuntimeObject
+struct U3CU3Ec__DisplayClass66_0_tABB3C8FBCD831E328FDF76437D80916013BCE568  : public RuntimeObject
 {
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___onClick;
 };
@@ -33441,6 +33441,9 @@ struct ShoeTryOnApp_t920B3C82C7F0651EDA46421807A248B4339723D9  : public MonoBeha
 	String_t* ___m_PermissionStatus;
 	float ___m_NextStatusUpdate;
 	bool ___m_PlanesShown;
+	bool ___m_ARStarted;
+	float ___m_StuckSince;
+	int32_t ___m_SessionRestarts;
 	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Font;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_SafeArea;
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___m_LastSafeArea;
@@ -43498,7 +43501,7 @@ const Il2CppTypeDefinitionSizes g_typeDefinitionSize13543 = { sizeof(ShoeSizeCha
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize13544;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize13544 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize13545;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize13545 = { sizeof(U3CU3Ec__DisplayClass61_0_tB716285126D3DF61994AB388FC4AE5EEA4F97F7D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize13545 = { sizeof(U3CU3Ec__DisplayClass66_0_tABB3C8FBCD831E328FDF76437D80916013BCE568), -1, 0, 0 };
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize13546;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize13546 = { sizeof(ShoeTryOnApp_t920B3C82C7F0651EDA46421807A248B4339723D9), -1, sizeof(ShoeTryOnApp_t920B3C82C7F0651EDA46421807A248B4339723D9_StaticFields), 0 };
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize13547;
