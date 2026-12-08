@@ -106,7 +106,7 @@ IL2CPP_EXTERN_C void STDCALL ios_sgemm(int32_t, int32_t, int32_t, int32_t, int32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106921
+// Method Definition Index: 106948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSBLAS_ios_sgemm_mB6A7E33F3FA7EB6265BFB9EB5ABA2BCA8697E99E (int32_t ___0_Order, int32_t ___1_TransA, int32_t ___2_TransB, int32_t ___3_M, int32_t ___4_N, int32_t ___5_K, float ___6_alpha, float* ___7_A, int32_t ___8_lda, float* ___9_B, int32_t ___10_ldb, float ___11_beta, float* ___12_C, int32_t ___13_ldc, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -115,7 +115,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSBLAS_ios_sgemm_mB6A7E33F3FA7EB6265BFB
 	reinterpret_cast<PInvokeFunc>(ios_sgemm)(___0_Order, ___1_TransA, ___2_TransB, ___3_M, ___4_N, ___5_K, ___6_alpha, ___7_A, ___8_lda, ___9_B, ___10_ldb, ___11_beta, ___12_C, ___13_ldc);
 
 }
-// Method Definition Index: 106922
+// Method Definition Index: 106949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSBLAS_IsCurrentPlatformSupported_mDB5D722E81015817651D289F57E472BB0E281D95 (iOSBLAS_t497CC6E877D62028CF11AF2DFCAC6064B4BD4E61* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -133,7 +133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool iOSBLAS_IsCurrentPlatformSupported_mDB5D
 		return (bool)((((int32_t)L_0) == ((int32_t)8))? 1 : 0);
 	}
 }
-// Method Definition Index: 106923
+// Method Definition Index: 106950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSBLAS_SGEMM_mDE26CCE0CF3F9B664BD220C5EEB2B3D4FFE3FB79 (iOSBLAS_t497CC6E877D62028CF11AF2DFCAC6064B4BD4E61* __this, int32_t ___0_M, int32_t ___1_N, int32_t ___2_K, float* ___3_A, int32_t ___4_lda, float* ___5_B, int32_t ___6_ldb, float* ___7_C, int32_t ___8_ldc, float ___9_beta, bool ___10_transposeA, bool ___11_transposeB, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -211,7 +211,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 106924
+// Method Definition Index: 106951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSBLAS__ctor_m6601AF28D1642B2ECA37E0A671503F6F3E8B90F8 (iOSBLAS_t497CC6E877D62028CF11AF2DFCAC6064B4BD4E61* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

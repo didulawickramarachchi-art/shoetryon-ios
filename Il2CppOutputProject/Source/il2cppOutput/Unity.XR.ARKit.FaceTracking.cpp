@@ -657,7 +657,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRFaceBlendShape_get_blen
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106679
+// Method Definition Index: 106706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitBlendShapeCoefficient_get_blendShapeLocation_mA0E78579378AC7D952CF40FDCEFEE5B622CCB414 (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -666,7 +666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitBlendShapeCoefficient_get_blendS
 		return L_0;
 	}
 }
-// Method Definition Index: 106680
+// Method Definition Index: 106707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ARKitBlendShapeCoefficient_get_coefficient_m28E9DAF4BFA5DA0B32F868E55D6846381CC3188D (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -675,7 +675,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ARKitBlendShapeCoefficient_get_coeffici
 		return L_0;
 	}
 }
-// Method Definition Index: 106681
+// Method Definition Index: 106708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitBlendShapeCoefficient_Equals_m780B9E0EDE02341286FC3E873CED2046E4EEFE0C (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92 ___0_other, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -714,7 +714,7 @@ IL2CPP_EXTERN_C  bool ARKitBlendShapeCoefficient_Equals_m780B9E0EDE02341286FC3E8
 	_returnValue = ARKitBlendShapeCoefficient_Equals_m780B9E0EDE02341286FC3E873CED2046E4EEFE0C(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 106682
+// Method Definition Index: 106709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitBlendShapeCoefficient_Equals_m87EE75C073EA271F121C6A4E9F83A0D1DA7F295E (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -755,7 +755,7 @@ IL2CPP_EXTERN_C  bool ARKitBlendShapeCoefficient_Equals_m87EE75C073EA271F121C6A4
 	_returnValue = ARKitBlendShapeCoefficient_Equals_m87EE75C073EA271F121C6A4E9F83A0D1DA7F295E(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 106683
+// Method Definition Index: 106710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitBlendShapeCoefficient_GetHashCode_m3F6A13B3D637039D5ED1E835809E2172EF67E652 (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -782,7 +782,7 @@ IL2CPP_EXTERN_C  int32_t ARKitBlendShapeCoefficient_GetHashCode_m3F6A13B3D637039
 	_returnValue = ARKitBlendShapeCoefficient_GetHashCode_m3F6A13B3D637039D5ED1E835809E2172EF67E652(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 106684
+// Method Definition Index: 106711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitBlendShapeCoefficient_op_Equality_m3A3E0076D01FF78D80B025C1C5C85836C22D828F (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92 ___0_lhs, ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92 ___1_rhs, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -793,7 +793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitBlendShapeCoefficient_op_Equality_m
 		return L_1;
 	}
 }
-// Method Definition Index: 106685
+// Method Definition Index: 106712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitBlendShapeCoefficient_op_Inequality_m9331AC4D231D394B4D5FC21F13297BEF186BF3BF (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92 ___0_lhs, ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92 ___1_rhs, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -812,7 +812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitBlendShapeCoefficient_op_Inequality
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106686
+// Method Definition Index: 106713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_Initialize_m15F37E0C4AC297551E1B3EFC6FA549BF80A62F6B (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -825,7 +825,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_Initialize_m15F37E0C4AC297551E1B3EFC6FA549BF80A62F6B_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106687
+// Method Definition Index: 106714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_Shutdown_mBFABB28A46C0740EB7534F553ACF25FB0782160C (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -838,7 +838,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_Shutdown_mBFABB28A46C0740EB7534F553ACF25FB0782160C_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106688
+// Method Definition Index: 106715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_Start_m84297E297D9CC37F933B6D49E611ED3E79F7C775 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -851,7 +851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_Start_m84297E297D9CC37F933B6D49E611ED3E79F7C775_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106689
+// Method Definition Index: 106716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_Stop_m69DBAAFA741CDBE0EE163458094A141F3C5561B9 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -864,7 +864,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_Stop_m69DBAAFA741CDBE0EE163458094A141F3C5561B9_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106690
+// Method Definition Index: 106717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitFaceSubsystem_UnityARKit_FaceProvider_TryAcquireFaceBlendCoefficients_m10E52A93B2E8E1CF8F6A985F55DDB17F2A8F6AED (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, intptr_t* ___1_ptrBlendCoefficientData, int32_t* ___2_numArrayBlendCoefficients, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -877,7 +877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_TryAcquireFaceBlendCoefficients_m10E52A93B2E8E1CF8F6A985F55DDB17F2A8F6AED_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106691
+// Method Definition Index: 106718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ARKitFaceSubsystem_UnityARKit_FaceProvider_TryGetBlendShapes_m39D7ADA2C80CF6C96CCE56F1AA45DBA2E524C2D2 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, intptr_t* ___1_ptrBlendShapeData, int32_t* ___2_elementSize, int32_t* ___3_numArrayBlendShapes, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -890,7 +890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_TryGetBlendShapes_m39D7ADA2C80CF6C96CCE56F1AA45DBA2E524C2D2_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106692
+// Method Definition Index: 106719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitFaceSubsystem_UnityARKit_FaceProvider_IsSupported_mEA42433142BB1F5AEA7552B488868898EADF24DB (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -898,7 +898,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitFaceSubsystem_UnityARKit_FaceProvid
 		return (bool)0;
 	}
 }
-// Method Definition Index: 106693
+// Method Definition Index: 106720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_OnRegisterDescriptor_mEE2FC06CB7411E7ADD080679867E9F9A3CA68C70 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -911,7 +911,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_OnRegisterDescriptor_mEE2FC06CB7411E7ADD080679867E9F9A3CA68C70_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106694
+// Method Definition Index: 106721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitFaceSubsystem_UnityARKit_FaceProvider_IsEyeTrackingSupported_mE726F2F013169CBEB4A1A063DEFD28988F21F40B (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -919,7 +919,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARKitFaceSubsystem_UnityARKit_FaceProvid
 		return (bool)0;
 	}
 }
-// Method Definition Index: 106695
+// Method Definition Index: 106722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_DeallocateTempMemory_m17D539860EE21314C82D5DF3BFB61BC4A2F4C521 (intptr_t ___0_ptr, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -932,7 +932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_DeallocateTempMemory_m17D539860EE21314C82D5DF3BFB61BC4A2F4C521_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106696
+// Method Definition Index: 106723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* ARKitFaceSubsystem_UnityARKit_FaceProvider_AcquireChanges_m916A830D7A4A72664343B2BB621C136D5CC388A2 (void** ___0_addedPtr, int32_t* ___1_addedLength, void** ___2_updatedPtr, int32_t* ___3_updatedLength, void** ___4_removedPtr, int32_t* ___5_removedLength, int32_t* ___6_elementSize, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -945,7 +945,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* ARKitFaceSubsystem_UnityARKit_FaceProvi
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_AcquireChanges_m916A830D7A4A72664343B2BB621C136D5CC388A2_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106697
+// Method Definition Index: 106724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_ReleaseChanges_m91CCB21474CA1ACBD6BBDFDACED52F3D74F173E3 (void* ___0_context, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -958,7 +958,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_ReleaseChanges_m91CCB21474CA1ACBD6BBDFDACED52F3D74F173E3_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106698
+// Method Definition Index: 106725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* ARKitFaceSubsystem_UnityARKit_FaceProvider_AcquireFaceAnchor_m55C1054891F083234BEED7BEC08C94155F81E186 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, void** ___1_vertexPtr, void** ___2_uvPtr, int32_t* ___3_vertexCount, void** ___4_indexPtr, int32_t* ___5_triangleCount, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -971,7 +971,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* ARKitFaceSubsystem_UnityARKit_FaceProvi
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_AcquireFaceAnchor_m55C1054891F083234BEED7BEC08C94155F81E186_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106699
+// Method Definition Index: 106726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_ReleaseFaceAnchor_mE5C53D01751E620B2EBC7DE3536FD01F20C83B19 (void* ___0_faceAnchor, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -984,7 +984,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_ReleaseFaceAnchor_mE5C53D01751E620B2EBC7DE3536FD01F20C83B19_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106700
+// Method Definition Index: 106727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitFaceSubsystem_UnityARKit_FaceProvider_GetSupportedFaceCount_m6BCEA2067F06CA7B610D133EA0728B06EE7DE26F (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -992,7 +992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitFaceSubsystem_UnityARKit_FacePro
 		return 0;
 	}
 }
-// Method Definition Index: 106701
+// Method Definition Index: 106728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitFaceSubsystem_UnityARKit_FaceProvider_GetMaximumFaceCount_m36DDA9BE9EFC1C5E2AA89CF58B5294FD60ECA5D9 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1000,7 +1000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitFaceSubsystem_UnityARKit_FacePro
 		return 0;
 	}
 }
-// Method Definition Index: 106702
+// Method Definition Index: 106729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvider_SetRequestedMaximumFaceCount_mF0C50D6689BB4E37959E555BC02DD33FEFB4FEC4 (int32_t ___0_count, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3_StaticInit);
@@ -1013,7 +1013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_UnityARKit_FaceProvid
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ARKitFaceSubsystem_UnityARKit_FaceProvider_SetRequestedMaximumFaceCount_mF0C50D6689BB4E37959E555BC02DD33FEFB4FEC4_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 106703
+// Method Definition Index: 106730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitFaceSubsystem_UnityARKit_FaceProvider_GetRequestedMaximumFaceCount_m31E87814E2F50BAEC8215F38E5FEF016D82FA9E1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1021,7 +1021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitFaceSubsystem_UnityARKit_FacePro
 		return 0;
 	}
 }
-// Method Definition Index: 106704
+// Method Definition Index: 106731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t57A4323C5DA1D70B01024E0F9971C8E48DD7593E ARKitFaceSubsystem_GetBlendShapeCoefficients_m5545891E336BEAAD99969E3F49B3B304AC6680A0 (ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1117,7 +1117,7 @@ IL_0046:
 		return L_14;
 	}
 }
-// Method Definition Index: 106705
+// Method Definition Index: 106732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem_RegisterDescriptor_m03ED8D826DE70607A77C02E8A833263750199E49 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1172,7 +1172,7 @@ IL_0008:
 		return;
 	}
 }
-// Method Definition Index: 106706
+// Method Definition Index: 106733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem__ctor_mE938A16A2983EC1725276F9FCCEB59049E14AD62 (ARKitFaceSubsystem_t4F84E4DD9313FD287CDBD2800AEFD79604C714B3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1181,7 +1181,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem__ctor_mE938A16A2983EC
 		return;
 	}
 }
-// Method Definition Index: 106707
+// Method Definition Index: 106734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem__cctor_mAB9A2765F461EEA54EB04B3E5068B8516B1CB205 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1206,7 +1206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitFaceSubsystem__cctor_mAB9A2765F461E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106708
+// Method Definition Index: 106735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider__ctor_mE557240F7376917F2D01821CC7EB57FF4CB95F0D (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1224,7 +1224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider__ctor_mE557240F7376917F2D0
 		return;
 	}
 }
-// Method Definition Index: 106709
+// Method Definition Index: 106736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_Start_m4E6B0120294D8151FA95160A4580C963AE64A596 (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1241,7 +1241,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_Start_m4E6B0120294D8151FA9
 		return;
 	}
 }
-// Method Definition Index: 106710
+// Method Definition Index: 106737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_Stop_m46D064DB6A26D7BAC04BA81B40F0F3FFCBF4621D (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1258,7 +1258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_Stop_m46D064DB6A26D7BAC04B
 		return;
 	}
 }
-// Method Definition Index: 106711
+// Method Definition Index: 106738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_Destroy_m993DC61D1B2527ECE006FFA8FC08C8DD7F5C70D0 (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1275,7 +1275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_Destroy_m993DC61D1B2527ECE
 		return;
 	}
 }
-// Method Definition Index: 106712
+// Method Definition Index: 106739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_GetFaceMesh_m10FD94955FFE74FB19D1E2FD9DA8548E27B988DF (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, int32_t ___1_allocator, XRFaceMesh_t6B92499E6ECFF17A9BDCC6E531A79395795E2CD4* ___2_faceMesh, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1428,7 +1428,7 @@ IL_0106:
 		return;
 	}
 }
-// Method Definition Index: 106713
+// Method Definition Index: 106740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_t244050823CF4D8F3C9DFAE4AB0CEFA639C719119 ARKitProvider_GetChanges_mDB3CFE00BB4A2DA2A3D6DE1AD59F55BAC29A6E67 (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB ___0_defaultFace, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1500,7 +1500,7 @@ IL_0032:
 		return L_12;
 	}
 }
-// Method Definition Index: 106714
+// Method Definition Index: 106741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitProvider_get_supportedFaceCount_m3901671236CB9A1E676C20F4FA2B4EB30602074B (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1518,7 +1518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitProvider_get_supportedFaceCount_
 		return L_0;
 	}
 }
-// Method Definition Index: 106715
+// Method Definition Index: 106742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitProvider_get_currentMaximumFaceCount_mA38CCAD7F0E8E4D02B02DFBFED16297E8CF80BB2 (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1536,7 +1536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitProvider_get_currentMaximumFaceC
 		return L_0;
 	}
 }
-// Method Definition Index: 106716
+// Method Definition Index: 106743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitProvider_get_requestedMaximumFaceCount_mA0E4A22844C8C0ECCE8E8CF51C1765A6560FBF77 (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1554,7 +1554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ARKitProvider_get_requestedMaximumFac
 		return L_0;
 	}
 }
-// Method Definition Index: 106717
+// Method Definition Index: 106744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_set_requestedMaximumFaceCount_m5B38F90AC10B8B6475519F141008FF55E2B71CB6 (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1572,7 +1572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARKitProvider_set_requestedMaximumFaceCo
 		return;
 	}
 }
-// Method Definition Index: 106718
+// Method Definition Index: 106745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB ARKitProvider_TryGetBlendShapes_mB632AF8A1CCB443D39A4733199261A5099CDF4EE (ARKitProvider_tC9DB7F2938C6786F0C9A2B4F938D03480936B4D5* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1700,7 +1700,7 @@ IL_0068:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106719
+// Method Definition Index: 106746
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void TransformVerticesJob_Execute_mFE8F3FE2DBA23BB4024E72E08442A01EF412CDD5 (TransformVerticesJob_tB73B3B24A05F858703159F015A956CDC0269606D* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_i, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1743,7 +1743,7 @@ IL2CPP_EXTERN_C  void TransformVerticesJob_Execute_mFE8F3FE2DBA23BB4024E72E08442
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106720
+// Method Definition Index: 106747
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void TransformUVsJob_Execute_mD9162A35AE0A0E866BC3DC772C46BAA72CC50B16 (TransformUVsJob_t07A298E668CCDA8E976E56EED5B91E0DD2B652C7* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_i, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1781,7 +1781,7 @@ IL2CPP_EXTERN_C  void TransformUVsJob_Execute_mD9162A35AE0A0E866BC3DC772C46BAA72
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106722
+// Method Definition Index: 106749
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void TransformIndicesJob_Execute_m2364D4FF933D69C795F64D43A8AB13D5F2D0EA00 (TransformIndicesJob_t6325ED333C2D44C6A28FF43B005C0A30712ED595* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_i, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1824,7 +1824,7 @@ IL2CPP_EXTERN_C  void TransformIndicesJob_Execute_m2364D4FF933D69C795F64D43A8AB1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106723
+// Method Definition Index: 106750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRFaceBlendShapeExtensions_AsARKitBlendShapeLocation_mD202C17736FD05C0742246352FA729B36845736F (XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052 ___0_blendshape, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1837,7 +1837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRFaceBlendShapeExtensions_AsARKitBle
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 106679
+// Method Definition Index: 106706
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ARKitBlendShapeCoefficient_get_blendShapeLocation_mA0E78579378AC7D952CF40FDCEFEE5B622CCB414_inline (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1846,7 +1846,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ARKitBlendShapeCoefficien
 		return L_0;
 	}
 }
-// Method Definition Index: 106680
+// Method Definition Index: 106707
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ARKitBlendShapeCoefficient_get_coefficient_m28E9DAF4BFA5DA0B32F868E55D6846381CC3188D_inline (ARKitBlendShapeCoefficient_t9D99DABE935CCBD07EB493FF6CC346D4D4698D92* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

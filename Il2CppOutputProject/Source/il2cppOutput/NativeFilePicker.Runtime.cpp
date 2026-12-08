@@ -573,7 +573,7 @@ IL2CPP_EXTERN_C int32_t STDCALL _NativeFilePicker_IsFilePickerBusy();
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106795
+// Method Definition Index: 106822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeFilePicker__NativeFilePicker_CanPickMultipleFiles_m577761E7FB9E2DD727023B7891501EE53147489C (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -583,7 +583,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeFilePicker__NativeFilePicker_Ca
 
 	return returnValue;
 }
-// Method Definition Index: 106796
+// Method Definition Index: 106823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeFilePicker__NativeFilePicker_ConvertExtensionToUTI_m7D442376C952A40438C008401F0CABDAAA2C1DA6 (String_t* ___0_extension, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -605,7 +605,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeFilePicker__NativeFilePicker_
 
 	return _returnValue_unmarshaled;
 }
-// Method Definition Index: 106797
+// Method Definition Index: 106824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker__NativeFilePicker_PickFile_m61506E0B8577701A57DEE16F1C1F997B83EC6B6E (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_UTIs, int32_t ___1_UTIsCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -642,7 +642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker__NativeFilePicker_PickF
 	}
 
 }
-// Method Definition Index: 106798
+// Method Definition Index: 106825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker__NativeFilePicker_PickMultipleFiles_m5056D327D074242C34F91088400BAF2B21A0D75D (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_UTIs, int32_t ___1_UTIsCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -679,7 +679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker__NativeFilePicker_PickM
 	}
 
 }
-// Method Definition Index: 106799
+// Method Definition Index: 106826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker__NativeFilePicker_ExportFiles_m5016004D8018CA80A59C5AA52489C071A8312BB6 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_files, int32_t ___1_filesCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -716,7 +716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker__NativeFilePicker_Expor
 	}
 
 }
-// Method Definition Index: 106800
+// Method Definition Index: 106827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CheckPermission_mA503FE04D0E4F118E3B3A39F163DA59E45E74999 (bool ___0_readPermissionOnly, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -724,7 +724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CheckPermission_mA503FE
 		return (bool)1;
 	}
 }
-// Method Definition Index: 106801
+// Method Definition Index: 106828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_RequestPermissionAsync_m0A17ACEB29BEC46EFD9289EAC7EF24D8FB598633 (PermissionCallback_t5AFD0CA1795CD8ECA8C55C12D3C42CA5631BF181* ___0_callback, bool ___1_readPermissionOnly, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -735,7 +735,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_RequestPermissionAsync_
 		return;
 	}
 }
-// Method Definition Index: 106802
+// Method Definition Index: 106829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t262C20356081CCC67A37DF3C0409D331E3E1D885* NativeFilePicker_RequestPermissionAsync_m76FFABB0FD9C07BF6D41C3748D4D7EF61499920B (bool ___0_readPermissionOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -771,7 +771,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t262C20356081CCC67A37DF3C0409D331E3E1D
 		return L_7;
 	}
 }
-// Method Definition Index: 106803
+// Method Definition Index: 106830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_OpenSettings_mAE9DC3DF0D8ECDD36BEBCA55CC4319695FA6AC2E (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -779,7 +779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_OpenSettings_mAE9DC3DF0
 		return;
 	}
 }
-// Method Definition Index: 106804
+// Method Definition Index: 106831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CanPickMultipleFiles_m206788E893263B7B8586F5E00E3D3626EB0354FB (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -789,7 +789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CanPickMultipleFiles_m2
 		return (bool)((((int32_t)L_0) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 106805
+// Method Definition Index: 106832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CanExportFiles_mA687449FB6B1EB553522DA88DABAC843B31AE980 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -797,7 +797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CanExportFiles_mA687449
 		return (bool)1;
 	}
 }
-// Method Definition Index: 106806
+// Method Definition Index: 106833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CanExportMultipleFiles_mEAF4A6057A83982D647A7C5396823D97CFE75C9B (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -807,7 +807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_CanExportMultipleFiles_
 		return (bool)((((int32_t)L_0) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 106807
+// Method Definition Index: 106834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_IsFilePickerBusy_mB5A7E1D2367DDD7E2397B8E29E3D589BF996B85D (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -817,7 +817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeFilePicker_IsFilePickerBusy_mB5A7E
 		return L_0;
 	}
 }
-// Method Definition Index: 106808
+// Method Definition Index: 106835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeFilePicker_ConvertExtensionToFileType_m8309B8A700A58E84AA581610A31AD71EC13868EB (String_t* ___0_extension, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -862,7 +862,7 @@ IL_0020:
 		return L_7;
 	}
 }
-// Method Definition Index: 106809
+// Method Definition Index: 106836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_PickFile_m4DBDF074BE2DA301060F910C1984E92B37862878 (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* ___0_callback, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___1_allowedFileTypes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -935,7 +935,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 106810
+// Method Definition Index: 106837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_PickMultipleFiles_mF17C87966F90E11E06362C9A7BC54CD71B838662 (MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* ___0_callback, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___1_allowedFileTypes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1008,7 +1008,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 106811
+// Method Definition Index: 106838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_ExportFile_m426ED517F9F32AF7F76C697A9E526930AE982550 (String_t* ___0_filePath, FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1061,7 +1061,7 @@ IL_002b:
 		return;
 	}
 }
-// Method Definition Index: 106812
+// Method Definition Index: 106839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeFilePicker_ExportMultipleFiles_m30A16BADBC718548A293BFF9194A9969ADF7EF34 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_filePaths, FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1154,7 +1154,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_PermissionCallback_t5AFD0CA1795CD8E
 	il2cppPInvokeFunc(___0_permission);
 
 }
-// Method Definition Index: 106813
+// Method Definition Index: 106840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionCallback__ctor_mFFE3E172817EB89591780E6B9B31CD24778370EE (PermissionCallback_t5AFD0CA1795CD8ECA8C55C12D3C42CA5631BF181* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1189,14 +1189,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionCallback__ctor_mFFE3E172817EB8
 	}
 	__this->___extra_arg = (intptr_t)PermissionCallback_Invoke_m44F42C5FBA56836948249B7184FF020A8D73C386_Multicast;
 }
-// Method Definition Index: 106814
+// Method Definition Index: 106841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionCallback_Invoke_m44F42C5FBA56836948249B7184FF020A8D73C386 (PermissionCallback_t5AFD0CA1795CD8ECA8C55C12D3C42CA5631BF181* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_permission, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106815
+// Method Definition Index: 106842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PermissionCallback_BeginInvoke_m07822A9D611515665D63C7DCB58A19EBFE953F8B (PermissionCallback_t5AFD0CA1795CD8ECA8C55C12D3C42CA5631BF181* __this, int32_t ___0_permission, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1210,7 +1210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PermissionCallback_BeginInvoke
 	__d_args[0] = Box(Permission_t0082A6A8B788B8C0B0633A4500A53D9FD5E04BB0_il2cpp_TypeInfo_var, &___0_permission);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 106816
+// Method Definition Index: 106843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PermissionCallback_EndInvoke_mD22A4E0191FA6FA2D36A51F150717B5CA6DB525E (PermissionCallback_t5AFD0CA1795CD8ECA8C55C12D3C42CA5631BF181* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1259,7 +1259,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_FilePickedCallback_tD2661633E428329
 	____0_path_marshaled = NULL;
 
 }
-// Method Definition Index: 106817
+// Method Definition Index: 106844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilePickedCallback__ctor_mDC0CE5F123DC76DE666C1B5522DA389A2EC6D601 (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1302,14 +1302,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilePickedCallback__ctor_mDC0CE5F123DC76
 	}
 	__this->___extra_arg = (intptr_t)FilePickedCallback_Invoke_m0180E7EF84B4AD7032008716E629B80E51383FFC_Multicast;
 }
-// Method Definition Index: 106818
+// Method Definition Index: 106845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilePickedCallback_Invoke_m0180E7EF84B4AD7032008716E629B80E51383FFC (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* __this, String_t* ___0_path, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_path, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106819
+// Method Definition Index: 106846
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FilePickedCallback_BeginInvoke_mF092ECA41A3F9C481C115E9856DBD1B091E97B71 (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* __this, String_t* ___0_path, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1317,7 +1317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FilePickedCallback_BeginInvoke
 	__d_args[0] = ___0_path;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 106820
+// Method Definition Index: 106847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilePickedCallback_EndInvoke_m5BD5B3C5480F94EB69F5E11681A44851394F22C9 (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1388,7 +1388,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_MultipleFilesPickedCallback_t870958
 	}
 
 }
-// Method Definition Index: 106821
+// Method Definition Index: 106848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultipleFilesPickedCallback__ctor_mE68919290D29BF03E91DFDAD70C3A6E34B6DF685 (MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1431,14 +1431,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultipleFilesPickedCallback__ctor_mE6891
 	}
 	__this->___extra_arg = (intptr_t)MultipleFilesPickedCallback_Invoke_m5F2C10ABED9853F26F00282AD3799988E4266B7F_Multicast;
 }
-// Method Definition Index: 106822
+// Method Definition Index: 106849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultipleFilesPickedCallback_Invoke_m5F2C10ABED9853F26F00282AD3799988E4266B7F (MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_paths, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_paths, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106823
+// Method Definition Index: 106850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MultipleFilesPickedCallback_BeginInvoke_m0537C4EDA9A2DAC49CEFC14E677CF0E883F4FC4C (MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_paths, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1446,7 +1446,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MultipleFilesPickedCallback_Be
 	__d_args[0] = ___0_paths;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 106824
+// Method Definition Index: 106851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MultipleFilesPickedCallback_EndInvoke_mCA35D73F6DD240722E3042A6460A55991A0A9227 (MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1483,7 +1483,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_FilesExportedCallback_t0F578D490150
 	il2cppPInvokeFunc(static_cast<int32_t>(___0_success));
 
 }
-// Method Definition Index: 106825
+// Method Definition Index: 106852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilesExportedCallback__ctor_mE7DA398D9EF76E94F9A7EEF90FADC72160CB940A (FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1518,14 +1518,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilesExportedCallback__ctor_mE7DA398D9EF
 	}
 	__this->___extra_arg = (intptr_t)FilesExportedCallback_Invoke_m03C754BB4D3F455D5C9F615D6B3FFEEB25415E4F_Multicast;
 }
-// Method Definition Index: 106826
+// Method Definition Index: 106853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilesExportedCallback_Invoke_m03C754BB4D3F455D5C9F615D6B3FFEEB25415E4F (FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* __this, bool ___0_success, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_success, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106827
+// Method Definition Index: 106854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FilesExportedCallback_BeginInvoke_mB4379686AAC2F8D3D8573075E62998569EF72724 (FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* __this, bool ___0_success, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1533,7 +1533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FilesExportedCallback_BeginInv
 	__d_args[0] = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &___0_success);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 106828
+// Method Definition Index: 106855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilesExportedCallback_EndInvoke_mB5197203B13FBA8E7AE7B095FFA2481CB7F58E60 (FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1555,7 +1555,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FilesExportedCallback_EndInvoke_mB519720
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106829
+// Method Definition Index: 106856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0__ctor_m3B5A395E0231EB4E59D7262F39193147DD527369 (U3CU3Ec__DisplayClass12_0_t2C0EB739EB5C512D5327B8EB9003C71F14F67475* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1564,7 +1564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0__ctor_m3B5A395
 		return;
 	}
 }
-// Method Definition Index: 106830
+// Method Definition Index: 106857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0_U3CRequestPermissionAsyncU3Eb__0_m7C9205C6129EA27FD13CF490AEAE6CB269F561FC (U3CU3Ec__DisplayClass12_0_t2C0EB739EB5C512D5327B8EB9003C71F14F67475* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1584,7 +1584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0_U3CRequestPerm
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106831
+// Method Definition Index: 106858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass19_0__ctor_m0866A7D768BC26174BAC0EB3CFA12E07C9AD2CF8 (U3CU3Ec__DisplayClass19_0_tAC75EBA064D241593C9C99BA9F45184485135B53* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1593,7 +1593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass19_0__ctor_m0866A7D
 		return;
 	}
 }
-// Method Definition Index: 106832
+// Method Definition Index: 106859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass19_0_U3CPickFileU3Eb__0_m1CAA4C2353E24D9FC8FAD3ACAB505E32C32C1BF3 (U3CU3Ec__DisplayClass19_0_tAC75EBA064D241593C9C99BA9F45184485135B53* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1657,7 +1657,7 @@ IL_001d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106833
+// Method Definition Index: 106860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass20_0__ctor_m0065AB0A068AB95BCF44114B0F833435E9CF8FF4 (U3CU3Ec__DisplayClass20_0_tD1C879876F9DB4BCD9119B1BFCBEB2B9ED4AD6AF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1666,7 +1666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass20_0__ctor_m0065AB0
 		return;
 	}
 }
-// Method Definition Index: 106834
+// Method Definition Index: 106861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass20_0_U3CPickMultipleFilesU3Eb__0_m61DBC206853E5DBD97C2FDA58BC23D5799183190 (U3CU3Ec__DisplayClass20_0_tD1C879876F9DB4BCD9119B1BFCBEB2B9ED4AD6AF* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1757,7 +1757,7 @@ IL_0059:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106835
+// Method Definition Index: 106862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass21_0__ctor_mB4930923E26FEA34D55DE009CD3BDFBCB97FCE9F (U3CU3Ec__DisplayClass21_0_t6BA6947C25C06800B98001B131FC0C651E482A77* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1766,7 +1766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass21_0__ctor_mB493092
 		return;
 	}
 }
-// Method Definition Index: 106836
+// Method Definition Index: 106863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass21_0_U3CExportFileU3Eb__0_mAE2C84C327E261EBA56028568419BEE0AF41CEFF (U3CU3Ec__DisplayClass21_0_t6BA6947C25C06800B98001B131FC0C651E482A77* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1864,7 +1864,7 @@ IL_005b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106837
+// Method Definition Index: 106864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass22_0__ctor_mAEB81CA2D8F1C41FA34B20C1D93BB851CBB18432 (U3CU3Ec__DisplayClass22_0_t91C15FA5BAC0A3BB15D44B8CD7E661C71C28847C* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1873,7 +1873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass22_0__ctor_mAEB81CA
 		return;
 	}
 }
-// Method Definition Index: 106838
+// Method Definition Index: 106865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass22_0_U3CExportMultipleFilesU3Eb__0_mB50ED2A21D90F5D29DAC3EEF0E756FFFC817E164 (U3CU3Ec__DisplayClass22_0_t91C15FA5BAC0A3BB15D44B8CD7E661C71C28847C* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1964,7 +1964,7 @@ IL_0059:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 106839
+// Method Definition Index: 106866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FPResultCallbackiOS_get_IsBusy_mA89F6EF430BBA5429DDC0AB3C7CC3B3DAB8C7F47 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1979,7 +1979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FPResultCallbackiOS_get_IsBusy_mA89F6EF4
 		return L_0;
 	}
 }
-// Method Definition Index: 106840
+// Method Definition Index: 106867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_set_IsBusy_m9A023A5B59ACBCB4328BF8FCCB1321885E903D2A (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1995,7 +1995,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_set_IsBusy_m9A023A5B
 		return;
 	}
 }
-// Method Definition Index: 106841
+// Method Definition Index: 106868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FPResultCallbackiOS__NativeFilePicker_IsFilePickerBusy_m29848BBABC05EB2A5FC3EF08F31F464A1C541E4E (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2005,7 +2005,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FPResultCallbackiOS__NativeFilePicker
 
 	return returnValue;
 }
-// Method Definition Index: 106842
+// Method Definition Index: 106869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_Initialize_m103F05D5A516C3FD4D1EABEE05F66C38B14B2EC2 (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* ___0_pickCallback, MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* ___1_pickCallbackMultiple, FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* ___2_exportCallback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2085,7 +2085,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 106843
+// Method Definition Index: 106870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_Update_mA865FBFAAA82514C2B1F699B0700DB59349A13A8 (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2126,7 +2126,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 106844
+// Method Definition Index: 106871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_OnFilePicked_m5D2C6C8D8E90B797801BCBBC21BA22222D688F3A (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, String_t* ___0_path, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2169,7 +2169,7 @@ IL_0029:
 		return;
 	}
 }
-// Method Definition Index: 106845
+// Method Definition Index: 106872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_OnMultipleFilesPicked_mEB66FE47F2F03F97C755EA51C011500B9AD88A43 (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, String_t* ___0_paths, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2223,7 +2223,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 106846
+// Method Definition Index: 106873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_OnFilesExported_m009C384D687BA0824D13CC643E79C75E876D6385 (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2260,7 +2260,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 106847
+// Method Definition Index: 106874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS_OnOperationCancelled_mE9865AE81912463D793B7899CF862015D8A41EDB (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2326,7 +2326,7 @@ IL_004e:
 		return;
 	}
 }
-// Method Definition Index: 106848
+// Method Definition Index: 106875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* FPResultCallbackiOS_SplitPaths_m455BE020360AC0761822563FABA83811AB1F35F6 (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, String_t* ___0_paths, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2495,7 +2495,7 @@ IL_007f:
 		return L_39;
 	}
 }
-// Method Definition Index: 106849
+// Method Definition Index: 106876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS__ctor_m0C5BC9E6B3D8CF9AB70E50DA2ED1856DD3F0001D (FPResultCallbackiOS_t2800E0D8BA302BC76D83C4A6583DD7656FA7943A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2507,14 +2507,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FPResultCallbackiOS__ctor_m0C5BC9E6B3D8C
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 106814
+// Method Definition Index: 106841
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PermissionCallback_Invoke_m44F42C5FBA56836948249B7184FF020A8D73C386_inline (PermissionCallback_t5AFD0CA1795CD8ECA8C55C12D3C42CA5631BF181* __this, int32_t ___0_permission, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_permission, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106839
+// Method Definition Index: 106866
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FPResultCallbackiOS_get_IsBusy_mA89F6EF430BBA5429DDC0AB3C7CC3B3DAB8C7F47_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2529,28 +2529,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FPResultCallbackiOS_get_IsBu
 		return L_0;
 	}
 }
-// Method Definition Index: 106818
+// Method Definition Index: 106845
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FilePickedCallback_Invoke_m0180E7EF84B4AD7032008716E629B80E51383FFC_inline (FilePickedCallback_tD2661633E4283291D7B1FCC6EE9516C4BE3F2239* __this, String_t* ___0_path, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_path, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106822
+// Method Definition Index: 106849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MultipleFilesPickedCallback_Invoke_m5F2C10ABED9853F26F00282AD3799988E4266B7F_inline (MultipleFilesPickedCallback_t870958BD21A68D7D466C1483CC80788D72ECE453* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_paths, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_paths, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106826
+// Method Definition Index: 106853
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FilesExportedCallback_Invoke_m03C754BB4D3F455D5C9F615D6B3FFEEB25415E4F_inline (FilesExportedCallback_t0F578D4901501C874FF45D8A580B48E4B96B5C92* __this, bool ___0_success, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_success, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 106840
+// Method Definition Index: 106867
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FPResultCallbackiOS_set_IsBusy_m9A023A5B59ACBCB4328BF8FCCB1321885E903D2A_inline (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
